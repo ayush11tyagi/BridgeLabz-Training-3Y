@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: gray;
+          
+         
+        }
+
+        #container{  
+           
+           width: 100%;
+           display: grid;
+           grid-template-areas: "card1 card2 card3";
+           grid-template-columns: repeat(3, 200px);
+           gap:20px;
+           justify-content: center;
+           align-items: center;
+           animation: pageLoad 0.8s ease;
+           transition: all 0.5s ease;
+        }
+
+        .card-container{
+            height:450px;
+            width: 200px;
+            overflow: hidden;
+            margin: 20px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+        }
+        #image{
+            height: 70%;
+            width: 100%;
+            object-fit: cover;
+            border: 2px solid #ccc;
+        }
+        #image:hover{
+            transform: scale(1.1);
+            transition: all 0.5s ease;
+        }
+        img{
+            height: 100%;
+            width: 100%;
+        }
+        #description{
+            height: 30%;
+            width: 100%;
+            background-color: #f5f5f5;
+            padding-left: 10px;
+            gap: 10px;
+
+        }
+        
+        
+        p{
+            font-size: 14px;
+            color: #666;
+        }
+
+        #booking{
+            position: absolute;
+            top:20px;
+            right: 20px;
+            padding: 10px 20px;
+            background-color: green;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            box-shadow: 0px 0px 10px green;
+            display: none;
+        }
+
+        .bookingbtn{
+            padding: 5px 10px;
+            background-color: black;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        
+            width: 100px;
+            margin-top: 5px;
+            margin-left: -5px;
+            margin-bottom: 5px;
+        }
+        @keyframes pageLoad {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+       transform: translateY(0);
+    }
+}
+       
+       
+    
+        
+       
+
+    </style>
+</head>
+<body>
+     
+    <p id ="booking">Booking Confirmed!</p>
+    
+   <div id ="container">
+     <div class="card-container">
+       <div id="image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMBB7tvdT2-FgK-c9IPwW6BiVyhjJyK01oAXkzWTH1Jw&s=10"></div>
+       <div id="description">
+           <h3>Hanuman Ansh</h3><br>
+           <p> U | Hindi</p>
+           <button class="bookingbtn">Book Now</button>
+           
+       </div>
+     </div>
+
+     
+     <div class="card-container">
+       <div id="image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlmGB5Qs_78CQFZlIyskSc2CAuhYLHGhMklF51-GjSNA&s=10"></div>
+       <div id="description">
+           <h3>Mirzapur: The Movie</h3><br>
+           <p> A | Hindi</p>
+           <button class="bookingbtn">Book Now</button>
+       
+
+     </div>
+     </div>
+   
+   
+     <div class="card-container">
+       <div id="image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb5_g1hvn0HsSb94Mym2Gk5tdAZrG383RNKJyUJZGH1g&s"></div>
+       <div id="description">
+           <h3>Haiwan</h3><br>
+           <p> UA16+ | Hindi</p>
+           <button class="bookingbtn">Book Now</button>
+       </div>
+
+     </div>
+   
+     <div class="card-container">
+       <div id="image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUTVVGm4C-3OzvEDP1I2YEv6cMVoyc9v7jJi1_zPYyzQ&s=10"></div>
+       <div id="description">
+           <h3>Wild TamilNadu</h3><br>
+           <p> U | English</p>
+           <button class="bookingbtn">Book Now</button>
+       </div>
+
+     </div>
+  
+     <div class="card-container">
+       <div id="image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0c2BT8fQFigSx0ZG9S6NSahKqKrKAX-rwqduXOcQSBw&s=10"></div>
+       <div id="description">
+           <h3>Mandaadi</h3><br>
+           <p> UA16+ | Tamil and 1 more</p>
+           <button class="bookingbtn">Book Now</button>
+       </div>
+
+     </div>
+  
+     <div class="card-container">
+       <div id="image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRriIyTNYRDfuTTJ_df1I3qoM49oy4OKQguEveov3cb8Q&s=10"></div>
+       <div id="description">
+           <h3>The ODYSSEY</h3><br>
+           <p> A  | English</p>
+           <button class="bookingbtn">Book Now</button>
+       </div>
+
+     </div>
+   
+<script src="script.js"></script>
+        
+</body>
+</html>
